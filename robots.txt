@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://musesaddam.github.io/zoneproof/sitemap.xml

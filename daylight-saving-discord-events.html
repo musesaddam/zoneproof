@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daylight Saving Time and Your Discord Events: What Actually Breaks | ZoneProof</title>
+<meta name="description" content="Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.">
+<link rel="canonical" href="https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZoneProof">
+<meta property="og:title" content="Daylight Saving Time and Your Discord Events: What Actually Breaks | ZoneProof">
+<meta property="og:description" content="Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.">
+<meta property="og:url" content="https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Daylight Saving Time and Your Discord Events: What Actually Breaks",
+  "description": "Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.",
+  "datePublished": "2026-12-14",
+  "author": {
+    "@type": "Organization",
+    "name": "ZoneProof"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ZoneProof"
+  },
+  "mainEntityOfPage": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html",
+  "url": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Why did our weekly event move for some members?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The host may have kept the same local time while their offset changed, or the event may have kept the same UTC time while members' local clocks changed. Either choice shifts the local start for someone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which weeks cause the most confusion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The weeks around March and October or November are risky because the United States, Europe, and the United Kingdom change clocks on different Sundays. Sydney also changes in the opposite seasonal pattern."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do timestamps stop daylight saving problems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "They stop conversion mistakes by showing one exact moment in each viewer's local timezone. You still need to choose the right moment and post a fresh timestamp for each recurring date."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="wordmark" href="index.html">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap"><article class="narrow article">
+<p class="eyebrow">Seasonal planning</p>
+<h1>Daylight Saving Time and Your Discord Events: What Actually Breaks</h1>
+<p class="lead">Daylight saving time rarely breaks an event all at once. It nudges one city, then another, until a schedule that felt solid starts producing late arrivals and confused replies.</p>
+<p class="meta">By ZoneProof &middot; Published 14 December 2026 &middot; For global Discord admins</p>
+<h2>What daylight saving actually changes</h2>
+<p>Daylight saving time moves local clocks forward or back by an hour for part of the year. The event moment does not move on its own. What changes is the relationship between cities. If London springs forward while Karachi stays put, the gap between London and Karachi shrinks by one hour until London falls back again.</p>
+<p>Discord timestamps help because they store the exact moment. If you post <code>&lt;t:1773514800:F&gt;</code> for 19:00 UTC on 14 March 2026, each member sees that instant on their own clock. The risk moves back to choosing the right moment, which is where an admin can actually check the work.</p>
+<h2>The changeover weeks are the messy part</h2>
+<p>In the United States, clocks spring forward on the second Sunday in March and fall back on the first Sunday in November. In the European Union and the United Kingdom, the changes happen on the last Sunday in March and the last Sunday in October. Those different dates create short windows where the usual gap between New York and London or Berlin is not the gap people remember.</p>
+<p>March is a classic trap. New York may already be on EDT while London is still on GMT and Berlin is still on CET. A schedule built from a February screenshot can be an hour out for American members, even though European members see no change yet. October and November create the mirror problem in the other direction.</p>
+<blockquote><p>Daylight saving does not move your event. It moves the relationship between the clocks around it.</p></blockquote>
+<p>The background article on <a href="https://en.wikipedia.org/wiki/Daylight_saving_time">daylight saving time</a> is useful if you want the wider history and rules. For event planning, the practical point is smaller: never assume last month's offset still applies during a changeover month.</p>
+<h2>The southern hemisphere flips the pattern</h2>
+<p>Sydney reminds northern admins that seasons are local. When London and Berlin move into summer time, Sydney is heading toward winter. Sydney uses AEDT at UTC+11 during its daylight saving period, then returns to AEST at UTC+10. So the gap between Sydney and London changes from both ends across the year.</p>
+<div class="table-wrap"><table><caption>Offsets for the same cities in January and July</caption><thead><tr><th>City</th><th>Mid January offset</th><th>Mid July offset</th></tr></thead><tbody><tr><td>London</td><td>UTC+0</td><td>UTC+1</td></tr>
+<tr><td>Berlin</td><td>UTC+1</td><td>UTC+2</td></tr>
+<tr><td>New York</td><td>UTC-5</td><td>UTC-4</td></tr>
+<tr><td>Karachi</td><td>UTC+5</td><td>UTC+5</td></tr>
+<tr><td>Sydney</td><td>UTC+11</td><td>UTC+10</td></tr>
+</tbody></table></div>
+<p>Karachi is the calm reference in this table because it stays at UTC+5. That makes Karachi useful when you compare examples, but it does not make the other cities steady. A member in Karachi may see a London-hosted event move by an hour in spring, while the London host feels that nothing changed at all.</p>
+<h2>Recurring events need a decision</h2>
+<p>Every recurring event quietly chooses a rule. You can keep the host's local time fixed, which means the UTC moment shifts when the host's offset changes. Or you can keep the UTC moment fixed, which means the host's local start moves after a clock change. Both choices can be fair, but members need to know which one you picked.</p>
+<p>This is where <a href="posting-times-for-a-global-server.html">posting times for a global server</a> becomes more than a scheduling question. Fairness, host energy, and seasonal drift all sit in the same decision. A timestamp cannot choose the fair slot for you, but it can make the chosen slot clear.</p>
+<h2>A simple check before you post</h2>
+<p>Post the main time as <code>&lt;t:1797789600:F&gt;</code> style code, with the real number for your event, and add <code>R</code> if a relative countdown helps. Avoid screenshots of the displayed time. A screenshot from Berlin in summer tells a member in Karachi very little once the clocks change again.</p>
+<p>If UTC offsets still feel slippery, revisit <a href="utc-explained-for-discord-admins.html">UTC explained for Discord admins</a>, then return to the <a href="index.html">ZoneProof homepage</a> for the full set of guides. Daylight saving will keep moving the furniture. Your announcement can still point to one exact moment.</p>
+<section class="faq"><h2>FAQs</h2>
+<h3>Why did our weekly event move for some members?</h3><p>The host may have kept the same local time while their offset changed, or the event may have kept the same UTC time while members&#x27; local clocks changed. Either choice shifts the local start for someone.</p>
+<h3>Which weeks cause the most confusion?</h3><p>The weeks around March and October or November are risky because the United States, Europe, and the United Kingdom change clocks on different Sundays. Sydney also changes in the opposite seasonal pattern.</p>
+<h3>Do timestamps stop daylight saving problems?</h3><p>They stop conversion mistakes by showing one exact moment in each viewer&#x27;s local timezone. You still need to choose the right moment and post a fresh timestamp for each recurring date.</p>
+</section></article></main>
+<footer class="site-footer"><div class="footer-inner">
+<div><a class="wordmark" href="index.html">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
+<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+</div></footer>
+</body>
+</html>

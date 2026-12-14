@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UTC Explained for Discord Admins (Without the Headache) | ZoneProof</title>
+<meta name="description" content="A plain guide to UTC, offsets, and Unix time for Discord admins planning events across London, Berlin, Karachi, New York, and Sydney.">
+<link rel="canonical" href="https://musesaddam.github.io/zoneproof/utc-explained-for-discord-admins.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZoneProof">
+<meta property="og:title" content="UTC Explained for Discord Admins (Without the Headache) | ZoneProof">
+<meta property="og:description" content="A plain guide to UTC, offsets, and Unix time for Discord admins planning events across London, Berlin, Karachi, New York, and Sydney.">
+<meta property="og:url" content="https://musesaddam.github.io/zoneproof/utc-explained-for-discord-admins.html">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "UTC Explained for Discord Admins (Without the Headache)",
+  "description": "A plain guide to UTC, offsets, and Unix time for Discord admins planning events across London, Berlin, Karachi, New York, and Sydney.",
+  "datePublished": "2026-12-14",
+  "author": {
+    "@type": "Organization",
+    "name": "ZoneProof"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ZoneProof"
+  },
+  "mainEntityOfPage": "https://musesaddam.github.io/zoneproof/utc-explained-for-discord-admins.html",
+  "url": "https://musesaddam.github.io/zoneproof/utc-explained-for-discord-admins.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is UTC the same as GMT?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not exactly. GMT is a timezone name used in the United Kingdom in winter, while UTC is the global reference standard. They match in London during winter, but the terms have different roles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does UTC+5 mean?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It means the local clock is five hours ahead of UTC on that date. Karachi is UTC+5 through the year, so 19:00 UTC is midnight at the start of the next day in Karachi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to calculate Unix time by hand?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You only need to insert the correct timestamp code and check the preview. The number counts seconds since 1 January 1970 UTC, but Discord handles the local display for readers."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="wordmark" href="index.html">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
+<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main class="wrap"><article class="narrow article">
+<p class="eyebrow">Time reference guide</p>
+<h1>UTC Explained for Discord Admins (Without the Headache)</h1>
+<p class="lead">UTC sounds technical, but the idea is friendly: it gives every city one shared reference point, so a single event moment can be described without favouring anyone's local clock.</p>
+<p class="meta">By ZoneProof &middot; Published 14 December 2026 &middot; For global Discord admins</p>
+<h2>UTC is a reference, not a place</h2>
+<p>Coordinated Universal Time, shortened to UTC, is the standard reference used to line up clocks around the world. Nobody plans dinner by UTC in daily life, and that is fine. Its job is to sit behind local times and give systems a common point to measure from, much like a ruler gives different people the same scale.</p>
+<p>When you see London at UTC+0 in winter, it means London matches UTC at that time of year. Berlin at UTC+1 is one hour ahead. New York at UTC-5 is five hours behind. Karachi at UTC+5 is five hours ahead. The plus and minus signs simply show distance from the shared reference on a given date.</p>
+<p>That last phrase matters. An offset belongs to a date, not just to a city name. London moves to UTC+1 during British Summer Time. Berlin moves to UTC+2 in summer. Sydney is UTC+11 during its daylight saving period and UTC+10 outside it. If you keep the date attached, the numbers stay honest.</p>
+<h2>Unix time is UTC counted in seconds</h2>
+<p>Discord timestamps use Unix time, which counts seconds since 1 January 1970 at 00:00 UTC. That starting point is called the Unix epoch. The number looks unfriendly, but it is precise. <code>&lt;t:1767225600:F&gt;</code> points to midnight UTC at the start of 1 January 2026, and Discord displays that instant in the reader's local timezone and language.</p>
+<p>You do not need to memorise epoch numbers. You only need to know that the number identifies one instant. Change the number and you move the event. Keep the number and change the final style letter, and you only change how Discord presents the same instant. That is the difference between <code>&lt;t:1767225600:F&gt;</code> and <code>&lt;t:1767225600:R&gt;</code>.</p>
+<blockquote><p>UTC is the shared ruler. Local time is how each member reads the measurement at home.</p></blockquote>
+<p>This is why timestamps are stronger than a line of text saying 7 PM UTC. The text asks every member to convert. The code lets Discord do the local display work at the moment of reading. For the bigger picture, read <a href="why-discord-timestamps-beat-timezone-math.html">why Discord timestamps beat timezone math</a> before your next event post.</p>
+<h2>Reading a summer example</h2>
+<p>Summer offsets catch people out because several familiar cities shift at once. On Wednesday, 15 July 2026, <code>&lt;t:1784142000:F&gt;</code> points to 19:00 UTC. London is on BST, Berlin is on CEST, New York is on EDT, Karachi remains UTC+5, and Sydney is on standard time at UTC+10.</p>
+<div class="table-wrap"><table><caption>One instant on 15 July 2026, shown in five cities</caption><thead><tr><th>City</th><th>Local time</th><th>Offset on that date</th></tr></thead><tbody><tr><td>New York</td><td>3:00 PM, Wednesday 15 July</td><td>UTC-4</td></tr>
+<tr><td>London</td><td>8:00 PM, Wednesday 15 July</td><td>UTC+1</td></tr>
+<tr><td>Berlin</td><td>9:00 PM, Wednesday 15 July</td><td>UTC+2</td></tr>
+<tr><td>Karachi</td><td>12:00 AM, Thursday 16 July</td><td>UTC+5</td></tr>
+<tr><td>Sydney</td><td>5:00 AM, Thursday 16 July</td><td>UTC+10</td></tr>
+</tbody></table></div>
+<h2>UTC, GMT, and other near matches</h2>
+<p>People often treat UTC and GMT as the same thing in casual planning. For many event posts, the practical difference is small, but the terms are not identical. GMT is a timezone name used in the United Kingdom during winter, while UTC is the global time standard. The reference article on <a href="https://en.wikipedia.org/wiki/Coordinated_Universal_Time">Coordinated Universal Time</a> explains the standard in more detail.</p>
+<p>If your team writes schedules in a document, keep one column in UTC and let local columns be examples for a stated date. That prevents a common mess where a sheet copied from January quietly misleads people in July. Our guide to <a href="daylight-saving-discord-events.html">daylight saving and Discord events</a> shows where those seasonal shifts usually bite.</p>
+<h2>How admins should use UTC day to day</h2>
+<p>Before posting, check three things: the date, the reference time, and the preview. If the event is hosted from Berlin, confirm whether Berlin is on CET or CEST that week. If the host is in Sydney, check whether daylight saving is active there. Then insert the timestamp and let Discord present it locally.</p>
+<p>You will find the other guides from the <a href="index.html">ZoneProof homepage</a>, including posting windows for a global audience. UTC is not the whole answer, but it is the steady centre that makes the rest of the planning easier to trust.</p>
+<section class="faq"><h2>FAQs</h2>
+<h3>Is UTC the same as GMT?</h3><p>Not exactly. GMT is a timezone name used in the United Kingdom in winter, while UTC is the global reference standard. They match in London during winter, but the terms have different roles.</p>
+<h3>What does UTC+5 mean?</h3><p>It means the local clock is five hours ahead of UTC on that date. Karachi is UTC+5 through the year, so 19:00 UTC is midnight at the start of the next day in Karachi.</p>
+<h3>Do I need to calculate Unix time by hand?</h3><p>No. You only need to insert the correct timestamp code and check the preview. The number counts seconds since 1 January 1970 UTC, but Discord handles the local display for readers.</p>
+</section></article></main>
+<footer class="site-footer"><div class="footer-inner">
+<div><a class="wordmark" href="index.html">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
+<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+</div></footer>
+</body>
+</html>
