@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ZoneProof | Discord Timestamps and Timezones for Global Servers</title>
-<meta name="description" content="ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.">
+<title>Discord Timestamp Generator | ZoneProof</title>
+<meta name="description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.">
 <link rel="canonical" href="https://musesaddam.github.io/zoneproof/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ZoneProof">
-<meta property="og:title" content="ZoneProof | Discord Timestamps and Timezones for Global Servers">
-<meta property="og:description" content="ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.">
+<meta property="og:title" content="Discord Timestamp Generator | ZoneProof">
+<meta property="og:description" content="Free Discord timestamp generator tool with copy-ready codes, format styles, and guides. ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.">
 <meta property="og:url" content="https://musesaddam.github.io/zoneproof/">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="style.css">
@@ -77,10 +77,62 @@
       "isPartOf": {
         "@id": "https://musesaddam.github.io/zoneproof/#webpage"
       }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://musesaddam.github.io/zoneproof/#tool",
+      "name": "Discord Timestamp Generator by ZoneProof",
+      "url": "https://musesaddam.github.io/zoneproof/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "image": "https://musesaddam.github.io/zoneproof/tool.svg",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
+      }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://musesaddam.github.io/zoneproof/#howto",
+      "name": "How to use this Discord timestamp generator",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Pick date and time",
+          "text": "Pick the date and time of your event, deadline, or announcement in the picker."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Choose display style",
+          "text": "Choose a display style such as F for full date and time or R for a relative countdown."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Copy and paste",
+          "text": "Copy the generated code and paste it into your Discord message so every member sees their local time."
+        }
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://musesaddam.github.io/zoneproof/#tool-image",
+      "url": "https://musesaddam.github.io/zoneproof/tool.svg",
+      "name": "Discord timestamp generator tool by ZoneProof",
+      "width": 1200,
+      "height": 630
     }
   ]
 }
 </script>
+<meta property="og:image" content="https://musesaddam.github.io/zoneproof/tool.svg">
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
@@ -90,13 +142,38 @@
 <main class="wrap">
 <section class="hero"><div class="hero-grid"><div>
 <p class="eyebrow">For global Discord admins</p>
-<h1>Event times that make sense in every timezone</h1>
+<h1>Discord Timestamp Generator by ZoneProof</h1>
 <p class="lead">ZoneProof helps community admins announce one clear moment to members in London, New York, Karachi, Sydney, Berlin, and everywhere between, without asking anyone to convert hours in the replies.</p>
 <p>A Discord timestamp stores one exact instant and displays it in each viewer's local timezone and language. When you need to create that code, a <a href="https://dctimestampgen.com/">discord timestamp maker</a> can turn your chosen date and time into the format Discord understands, ready to paste into an announcement, event post, or pinned message.</p>
 <p>Our guides stay practical. You will find city tables for specific dates, plain explanations of UTC and daylight saving, and scheduling habits that share the awkward hours fairly instead of leaving the same region to wake up early every week.</p>
 </div>
 <aside class="clock-card"><h2>One post, many clocks</h2><p>Post <code>&lt;t:1768503600:F&gt;</code> once.</p><p>London reads Thursday evening, Karachi reads Friday midnight, and Sydney reads Friday morning. Same event, local words.</p><p>Add <code>&lt;t:1768503600:R&gt;</code> when a relative countdown helps members plan.</p></aside>
 </div></section>
+<section id="ts-tool" aria-label="Discord timestamp generator tool" style="border:2px solid rgb(29,201,89);border-radius:16px;padding:20px;margin:24px 0">
+<h2>Discord Timestamp Generator Tool</h2>
+<img src="tool.svg" alt="Discord timestamp generator tool by ZoneProof" width="1200" height="630" style="max-width:100%;height:auto;border-radius:12px">
+<p>Enter the moment you want to announce, choose the format that fits your post, and copy the generated timestamp code. Discord does the timezone maths for every reader, which keeps announcements short and stops the usual round of conversion questions.</p>
+<label for="ts-when"><strong>Date and time</strong></label><br>
+<input id="ts-when" type="datetime-local" style="padding:10px;margin:8px 0;max-width:100%">
+<br><label for="ts-style"><strong>Display style</strong></label><br>
+<select id="ts-style" style="padding:10px;margin:8px 0;max-width:100%">
+<option value="F">F - Full date and time</option><option value="f">f - Short date and time</option>
+<option value="R">R - Relative (in 2 hours)</option><option value="D">D - Long date</option>
+<option value="d">d - Short date</option><option value="T">T - Long time</option><option value="t">t - Short time</option>
+</select>
+<p><strong>Your Discord timestamp code:</strong></p>
+<input id="ts-out" type="text" readonly style="padding:12px;width:100%;box-sizing:border-box;font-family:monospace">
+<p>Preview in your timezone: <strong id="ts-preview"></strong></p>
+<button id="ts-copy" type="button" style="padding:12px 20px;border:0;border-radius:10px;background:rgb(29,201,89);color:#fff;cursor:pointer">Copy timestamp code</button>
+<span id="ts-copied" aria-live="polite"></span>
+<h3>How to use this Discord timestamp generator</h3>
+<ol>
+<li>Pick the date and time of your event, deadline, or announcement in the picker above.</li>
+<li>Choose a display style. Use F for a full date and time, or R for a relative countdown such as in 2 hours.</li>
+<li>Copy the generated code and paste it into your Discord message. Every member sees the moment in their own local timezone.</li>
+</ol>
+</section>
+
 <section><h2>Start with these guides</h2><div class="topic-list"><div class="topic-row"><div class="topic-num">01</div><div><h3><a href="why-discord-timestamps-beat-timezone-math.html">Why Discord Timestamps Beat Timezone Math for Global Servers</a></h3><p>One coded moment, displayed on every member's own clock, with city examples from New York to Sydney.</p></div><div class="arrow" aria-hidden="true">&rarr;</div></div><div class="topic-row"><div class="topic-num">02</div><div><h3><a href="utc-explained-for-discord-admins.html">UTC Explained for Discord Admins (Without the Headache)</a></h3><p>Offsets, Unix seconds, and summer examples explained in plain language for busy mod teams.</p></div><div class="arrow" aria-hidden="true">&rarr;</div></div><div class="topic-row"><div class="topic-num">03</div><div><h3><a href="daylight-saving-discord-events.html">Daylight Saving Time and Your Discord Events: What Actually Breaks</a></h3><p>The changeover weeks, recurring event traps, and why Sydney moves against London and Berlin.</p></div><div class="arrow" aria-hidden="true">&rarr;</div></div><div class="topic-row"><div class="topic-num">04</div><div><h3><a href="posting-times-for-a-global-server.html">Posting Times for a Global Discord Server: A Practical Playbook</a></h3><p>Anchor windows, fair rotation, and reminder timing for members spread across several regions.</p></div><div class="arrow" aria-hidden="true">&rarr;</div></div><div class="topic-row"><div class="topic-num">05</div><div><h3><a href="timezone-abbreviations-trap.html">The Timezone Abbreviation Trap: Why '7 PM EST' Fails Your Members</a></h3><p>Why EST, CST, and IST mislead global readers, and what to write in announcements instead.</p></div><div class="arrow" aria-hidden="true">&rarr;</div></div></div></section>
 <section><h2>A calmer announcement habit</h2>
 <div class="steps">
@@ -126,6 +203,7 @@
 <p>The first guide explains why timestamps beat manual timezone maths, with city examples. The UTC guide covers offsets and Unix seconds in plain language for mod teams. The daylight saving guide walks through changeover weeks and recurring events, the posting times playbook looks at anchor windows and fair rotation, and the abbreviation guide shows why 7 PM EST fails global readers and what to write instead. The shared standard is one exact moment, shown locally, with notice that respects sleep and work.</p>
 </section>
 <section>
+<section><h2>Conclusion</h2><p>Whether the moment is an event, a deadline, or a regular meetup, a generated timestamp keeps it exact. Create the code above, paste it once, and trust every member's Discord to show their local version.</p></section>
 <h2>Frequently asked questions</h2>
 <h3>Why not just list the time in several cities?</h3>
 <p>City lists help a few readers and leave everyone else converting anyway. They also go stale when daylight saving shifts one city but not another. A timestamp shows every member their own local date and time from one code.</p>
@@ -141,5 +219,12 @@
 <div><a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
 <div class="footer-links"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
 </div></footer>
+<script>
+(function(){var w=document.getElementById("ts-when"),s=document.getElementById("ts-style"),o=document.getElementById("ts-out"),p=document.getElementById("ts-preview"),c=document.getElementById("ts-copy"),m=document.getElementById("ts-copied");
+function pad(n){return String(n).padStart(2,"0")}var now=new Date();w.value=now.getFullYear()+"-"+pad(now.getMonth()+1)+"-"+pad(now.getDate())+"T"+pad(now.getHours())+":"+pad(now.getMinutes());
+function upd(){var d=new Date(w.value);if(isNaN(d))return;var u=Math.floor(d.getTime()/1000);o.value="<t:"+u+":"+s.value+">";p.textContent=d.toLocaleString(undefined,{dateStyle:"full",timeStyle:"short"});}
+w.addEventListener("input",upd);s.addEventListener("change",upd);upd();
+c.addEventListener("click",function(){o.select();if(navigator.clipboard){navigator.clipboard.writeText(o.value).then(function(){m.textContent=" Copied.";});}else{document.execCommand("copy");m.textContent=" Copied.";}});})();
+</script>
 </body>
 </html>
