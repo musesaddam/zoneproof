@@ -16,49 +16,101 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Daylight Saving Time and Your Discord Events: What Actually Breaks",
-  "description": "Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.",
-  "datePublished": "2026-12-14",
-  "author": {
-    "@type": "Organization",
-    "name": "ZoneProof"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "ZoneProof"
-  },
-  "mainEntityOfPage": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html",
-  "url": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Why did our weekly event move for some members?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The host may have kept the same local time while their offset changed, or the event may have kept the same UTC time while members' local clocks changed. Either choice shifts the local start for someone."
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/zoneproof/#website",
+      "name": "ZoneProof",
+      "url": "https://musesaddam.github.io/zoneproof/",
+      "description": "ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#webpage",
+      "url": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html",
+      "name": "Daylight Saving Time and Your Discord Events: What Actually Breaks | ZoneProof",
+      "description": "Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#breadcrumb"
       }
     },
     {
-      "@type": "Question",
-      "name": "Which weeks cause the most confusion?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The weeks around March and October or November are risky because the United States, Europe, and the United Kingdom change clocks on different Sundays. Sydney also changes in the opposite seasonal pattern."
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/zoneproof/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Daylight Saving Time and Your Discord Events: What Actually Breaks",
+          "item": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Daylight Saving Time and Your Discord Events: What Actually Breaks",
+      "description": "Learn how daylight saving shifts break Discord event times, which weeks cause trouble, and how timestamps keep global members aligned.",
+      "datePublished": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "name": "ZoneProof"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZoneProof",
+        "url": "https://musesaddam.github.io/zoneproof/"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#webpage"
+      },
+      "url": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html",
+      "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
       }
     },
     {
-      "@type": "Question",
-      "name": "Do timestamps stop daylight saving problems?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "They stop conversion mistakes by showing one exact moment in each viewer's local timezone. You still need to choose the right moment and post a fresh timestamp for each recurring date."
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did our weekly event move for some members?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The host may have kept the same local time while their offset changed, or the event may have kept the same UTC time while members' local clocks changed. Either choice shifts the local start for someone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which weeks cause the most confusion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The weeks around March and October or November are risky because the United States, Europe, and the United Kingdom change clocks on different Sundays. Sydney also changes in the opposite seasonal pattern."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do timestamps stop daylight saving problems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They stop conversion mistakes by showing one exact moment in each viewer's local timezone. You still need to choose the right moment and post a fresh timestamp for each recurring date."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/daylight-saving-discord-events.html#webpage"
       }
     }
   ]
@@ -67,8 +119,8 @@
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
-<a class="wordmark" href="index.html">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
+<nav aria-label="Main navigation"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </div></header>
 <main class="wrap"><article class="narrow article">
 <p class="eyebrow">Seasonal planning</p>
@@ -97,15 +149,15 @@
 <p>This is where <a href="posting-times-for-a-global-server.html">posting times for a global server</a> becomes more than a scheduling question. Fairness, host energy, and seasonal drift all sit in the same decision. A timestamp cannot choose the fair slot for you, but it can make the chosen slot clear.</p>
 <h2>A simple check before you post</h2>
 <p>Post the main time as <code>&lt;t:1797789600:F&gt;</code> style code, with the real number for your event, and add <code>R</code> if a relative countdown helps. Avoid screenshots of the displayed time. A screenshot from Berlin in summer tells a member in Karachi very little once the clocks change again.</p>
-<p>If UTC offsets still feel slippery, revisit <a href="utc-explained-for-discord-admins.html">UTC explained for Discord admins</a>, then return to the <a href="index.html">ZoneProof homepage</a> for the full set of guides. Daylight saving will keep moving the furniture. Your announcement can still point to one exact moment.</p>
+<p>If UTC offsets still feel slippery, revisit <a href="utc-explained-for-discord-admins.html">UTC explained for Discord admins</a>, then return to the <a href="https://musesaddam.github.io/zoneproof/">ZoneProof homepage</a> for the full set of guides. Daylight saving will keep moving the furniture. Your announcement can still point to one exact moment.</p>
 <section class="faq"><h2>FAQs</h2>
 <h3>Why did our weekly event move for some members?</h3><p>The host may have kept the same local time while their offset changed, or the event may have kept the same UTC time while members&#x27; local clocks changed. Either choice shifts the local start for someone.</p>
 <h3>Which weeks cause the most confusion?</h3><p>The weeks around March and October or November are risky because the United States, Europe, and the United Kingdom change clocks on different Sundays. Sydney also changes in the opposite seasonal pattern.</p>
 <h3>Do timestamps stop daylight saving problems?</h3><p>They stop conversion mistakes by showing one exact moment in each viewer&#x27;s local timezone. You still need to choose the right moment and post a fresh timestamp for each recurring date.</p>
 </section></article></main>
 <footer class="site-footer"><div class="footer-inner">
-<div><a class="wordmark" href="index.html">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+<div><a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
+<div class="footer-links"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
 </div></footer>
 </body>
 </html>

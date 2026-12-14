@@ -16,49 +16,101 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "The Timezone Abbreviation Trap: Why '7 PM EST' Fails Your Members",
-  "description": "Why timezone abbreviations such as EST and CST confuse Discord members, and what to write instead for a clear global announcement.",
-  "datePublished": "2026-12-14",
-  "author": {
-    "@type": "Organization",
-    "name": "ZoneProof"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "ZoneProof"
-  },
-  "mainEntityOfPage": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html",
-  "url": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  "@graph": [
     {
-      "@type": "Question",
-      "name": "Why is EST often wrong in summer?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "EST is Eastern Standard Time at UTC-5. In summer, much of eastern North America uses EDT at UTC-4, so writing EST can shift the event by an hour for careful readers."
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/zoneproof/#website",
+      "name": "ZoneProof",
+      "url": "https://musesaddam.github.io/zoneproof/",
+      "description": "ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#webpage",
+      "url": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html",
+      "name": "The Timezone Abbreviation Trap: Why '7 PM EST' Fails Your Members | ZoneProof",
+      "description": "Why timezone abbreviations such as EST and CST confuse Discord members, and what to write instead for a clear global announcement.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
+      },
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#breadcrumb"
       }
     },
     {
-      "@type": "Question",
-      "name": "What should I write instead of 7 PM EST?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Post a Discord timestamp for the exact moment, then add the host city and date in plain words if needed. Members will see the start in their own local timezone and language."
+      "@type": "BreadcrumbList",
+      "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://musesaddam.github.io/zoneproof/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "The Timezone Abbreviation Trap: Why '7 PM EST' Fails Your Members",
+          "item": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "The Timezone Abbreviation Trap: Why '7 PM EST' Fails Your Members",
+      "description": "Why timezone abbreviations such as EST and CST confuse Discord members, and what to write instead for a clear global announcement.",
+      "datePublished": "2026-12-14",
+      "author": {
+        "@type": "Organization",
+        "name": "ZoneProof"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZoneProof",
+        "url": "https://musesaddam.github.io/zoneproof/"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#webpage"
+      },
+      "url": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html",
+      "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#article",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
       }
     },
     {
-      "@type": "Question",
-      "name": "Are timezone abbreviations ever safe to use?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "They can work in technical notes when paired with a city, date, and offset. For public Discord announcements, a timestamp is clearer and avoids clashes such as the several meanings of CST."
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is EST often wrong in summer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EST is Eastern Standard Time at UTC-5. In summer, much of eastern North America uses EDT at UTC-4, so writing EST can shift the event by an hour for careful readers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I write instead of 7 PM EST?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Post a Discord timestamp for the exact moment, then add the host city and date in plain words if needed. Members will see the start in their own local timezone and language."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are timezone abbreviations ever safe to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They can work in technical notes when paired with a city, date, and offset. For public Discord announcements, a timestamp is clearer and avoids clashes such as the several meanings of CST."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/timezone-abbreviations-trap.html#webpage"
       }
     }
   ]
@@ -67,8 +119,8 @@
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
-<a class="wordmark" href="index.html">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
+<nav aria-label="Main navigation"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </div></header>
 <main class="wrap"><article class="narrow article">
 <p class="eyebrow">Clear announcements</p>
@@ -93,7 +145,7 @@
 <h2>What to write instead</h2>
 <p>Use the timestamp as the main time, then add context that helps humans plan. For example: Community quiz starts <code>&lt;t:1784142000:F&gt;</code>, hosted from Berlin, with doors open fifteen minutes early. That sentence gives the exact local display, the host city, and a practical detail. It does not ask anyone to decode CEST.</p>
 <p>If you must include an abbreviation in a schedule document, pair it with the city, date, and offset. Write Berlin, 15 July 2026, CEST (UTC+2), not just 9 PM CEST. Write New York, 15 January 2026, EST (UTC-5), not just 2 PM EST. The extra words look small, but they remove the guesswork.</p>
-<p>For planning across regions, keep UTC in the master schedule and let the public post use local display. Our guide to <a href="utc-explained-for-discord-admins.html">UTC for Discord admins</a> explains how offsets work, while the <a href="index.html">ZoneProof homepage</a> links the full set of scheduling guides.</p>
+<p>For planning across regions, keep UTC in the master schedule and let the public post use local display. Our guide to <a href="utc-explained-for-discord-admins.html">UTC for Discord admins</a> explains how offsets work, while the <a href="https://musesaddam.github.io/zoneproof/">ZoneProof homepage</a> links the full set of scheduling guides.</p>
 <h2>A kinder standard for announcements</h2>
 <p>Set a simple server rule: event posts use timestamps, not bare abbreviations. Mods can gently fix posts that say 7 PM EST by asking for the city and date, then replacing the line with a timestamp. After a few weeks, members copy the better format because it is easier to read and easier to share.</p>
 <p>Abbreviations still have a place in technical notes and historical records. They just make poor invitations. When you want people in London, Berlin, Karachi, New York, and Sydney to arrive together, give them one exact moment and let Discord show it on their own clocks.</p>
@@ -103,8 +155,8 @@
 <h3>Are timezone abbreviations ever safe to use?</h3><p>They can work in technical notes when paired with a city, date, and offset. For public Discord announcements, a timestamp is clearer and avoids clashes such as the several meanings of CST.</p>
 </section></article></main>
 <footer class="site-footer"><div class="footer-inner">
-<div><a class="wordmark" href="index.html">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+<div><a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
+<div class="footer-links"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
 </div></footer>
 </body>
 </html>

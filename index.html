@@ -17,17 +17,75 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ZoneProof",
-  "url": "https://musesaddam.github.io/zoneproof/",
-  "description": "Calm guides to Discord timestamps, UTC, daylight saving, and fair posting times for global communities."
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://musesaddam.github.io/zoneproof/#website",
+      "name": "ZoneProof",
+      "url": "https://musesaddam.github.io/zoneproof/",
+      "description": "ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://musesaddam.github.io/zoneproof/#webpage",
+      "url": "https://musesaddam.github.io/zoneproof/",
+      "name": "ZoneProof | Discord Timestamps and Timezones for Global Servers",
+      "description": "ZoneProof explains Discord timestamps, UTC, daylight saving, and fair posting times for global communities in London, New York, Karachi, Sydney, and Berlin.",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#website"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why not just list the time in several cities?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "City lists help a few readers and leave everyone else converting anyway. They also go stale when daylight saving shifts one city but not another. A timestamp shows every member their own local date and time from one code."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is UTC, and should announcements use it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "UTC is the shared reference clock that timezone offsets are measured from, and it never shifts for daylight saving. It suits planning inside a mod team. For members, a timestamp is kinder, because Discord turns the moment into local words."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does daylight saving affect a weekly Discord event?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When clocks change, the gap between regions changes, and changeover weekends differ by country. A fixed timestamp does not repeat weekly by itself, so create a fresh code for each date and decide what stays steady."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can a global server share awkward hours fairly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rotate some event slots across regions instead of fixing every event to the host evening. Publish the rotation in advance, use timestamps in every announcement, and check attendance by region now and then."
+          }
+        }
+      ],
+      "@id": "https://musesaddam.github.io/zoneproof/#faq",
+      "isPartOf": {
+        "@id": "https://musesaddam.github.io/zoneproof/#webpage"
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
 <header class="site-header"><div class="header-inner">
-<a class="wordmark" href="index.html">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+<a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span><span class="tagline">Discord times without the guesswork</span></a>
+<nav aria-label="Main navigation"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </div></header>
 <main class="wrap">
 <section class="hero"><div class="hero-grid"><div>
@@ -49,10 +107,39 @@
 <blockquote><p>Clear time formatting is part of hospitality. Members should spend their energy joining in, not decoding the invitation.</p></blockquote>
 <p>Whether you run a study server, a gaming community, a fan club, or a support group, the rule is the same: store one exact moment, show it locally, and give people enough notice to plan around work, school, family, and sleep.</p>
 </section>
+
+<section>
+<h2>How one timestamp serves many clocks</h2>
+<p>A global server does not share one evening. When a host in Berlin posts for 8 in the evening, members in Karachi are near midnight and members in Sydney are into the next morning. Plain text forces every reader to work out which day and hour applies to them, and some will get it wrong through no fault of their own.</p>
+<p>The code <code>&lt;t:UNIX:STYLE&gt;</code> stores one exact moment as a count of seconds, and the final letter picks the display style. Discord shows that moment in each viewer's local timezone. Use <code>F</code> for the full date and time, and add <code>R</code> for a relative line such as in 5 hours. Short time <code>t</code>, long time <code>T</code>, short date <code>d</code>, long date <code>D</code>, and compact <code>f</code> cover same day notes and deadlines.</p>
+</section>
+<section>
+<h2>Who ZoneProof is for</h2>
+<p>ZoneProof is for admins whose members wake up, work, study, and play in different parts of the world: gaming communities across continents, study servers with classes in several regions, fan clubs, and support groups where a missed session means a long wait. The guides assume no maths background. They explain UTC in plain words, show what daylight saving does to a weekly event, and give habits that share early mornings and late nights fairly.</p>
+</section>
+<section>
+<h2>Mistakes that make global servers feel unfair</h2>
+<p>The most common mistake is an abbreviation such as EST, CST, or IST, which can point to different places and can stop being correct when clocks change for summer. A second mistake is always scheduling for the host region, leaving Sydney members with the small hours every week. Rotate some slots instead. A third is treating daylight saving as a minor detail: changeover weekends differ by country, and southern hemisphere regions move the other way, so use a fresh timestamp for each date.</p>
+</section>
+<section>
+<h2>What the five guides cover</h2>
+<p>The first guide explains why timestamps beat manual timezone maths, with city examples. The UTC guide covers offsets and Unix seconds in plain language for mod teams. The daylight saving guide walks through changeover weeks and recurring events, the posting times playbook looks at anchor windows and fair rotation, and the abbreviation guide shows why 7 PM EST fails global readers and what to write instead. The shared standard is one exact moment, shown locally, with notice that respects sleep and work.</p>
+</section>
+<section>
+<h2>Frequently asked questions</h2>
+<h3>Why not just list the time in several cities?</h3>
+<p>City lists help a few readers and leave everyone else converting anyway. They also go stale when daylight saving shifts one city but not another. A timestamp shows every member their own local date and time from one code.</p>
+<h3>What is UTC, and should announcements use it?</h3>
+<p>UTC is the shared reference clock that timezone offsets are measured from, and it never shifts for daylight saving. It suits planning inside a mod team. For members, a timestamp is kinder, because Discord turns the moment into local words.</p>
+<h3>How does daylight saving affect a weekly Discord event?</h3>
+<p>When clocks change, the gap between regions changes, and changeover weekends differ by country. A fixed timestamp does not repeat weekly by itself, so create a fresh code for each date and decide what stays steady.</p>
+<h3>How can a global server share awkward hours fairly?</h3>
+<p>Rotate some event slots across regions instead of fixing every event to the host evening. Publish the rotation in advance, use timestamps in every announcement, and check attendance by region now and then.</p>
+</section>
 </main>
 <footer class="site-footer"><div class="footer-inner">
-<div><a class="wordmark" href="index.html">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
-<div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
+<div><a class="wordmark" href="https://musesaddam.github.io/zoneproof/">Zone<span>Proof</span></a><p>Calm, practical guides for Discord admins whose members wake up, work, and play in different parts of the world.</p></div>
+<div class="footer-links"><a href="https://musesaddam.github.io/zoneproof/">discord timestamp generator</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></div>
 </div></footer>
 </body>
 </html>
